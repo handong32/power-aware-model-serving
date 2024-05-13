@@ -1,0 +1,2 @@
+input_dim,depth_radius,avg_time(ms)
+[1, 7, 7, 512],1,527.202

@@ -1,0 +1,2 @@
+input_dim,num_outputs,avg_time(ms)
+[1, 1, 1, 1024],1000,203.781

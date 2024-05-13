@@ -1,0 +1,2 @@
+input_dim,filter_dim,stride,avg_time(ms)
+[10, 14, 14, 1024],[1, 1, 1024, 256],[1, 1, 1, 1],2293.818
