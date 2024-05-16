@@ -1,4 +1,0 @@
-accuracy: 0.3539
-f1: 0.2232
-precision: 0.3371
-recall: 0.2796
